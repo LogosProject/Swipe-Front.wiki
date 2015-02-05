@@ -1,6 +1,6 @@
 Bienvenue sur le Wiki de Logos Swipe ! Vous y trouverez plus d'informations sur les choix techniques, la conception et les exigences minimales requises pour faire fonctionner l'application sur votre smartphone.
 
-Le wiki général de **Logos** est [ici](http://wiki-logos.bitnamiapp.com/mediawiki/Main_Page).
+      Le wiki général de **Logos** est [ici](http://wiki-logos.bitnamiapp.com/mediawiki/Main_Page).
 
 ## Description
 
