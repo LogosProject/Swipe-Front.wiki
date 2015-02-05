@@ -11,4 +11,5 @@
 
 > Vous avez la possibilité de créer un débat pour chacun de ces "duels". Vous pouvez y noter vos arguments, vos sources, vos raisonnements, vos exemples et contre-exemples, vos remarques...
 
+
 Lorsque vous avez terminé, vous pouvez visualiser une évaluation de vos solutions sous forme de graphiques !
