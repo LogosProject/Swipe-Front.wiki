@@ -6,7 +6,7 @@ Logos Swipe est une application Android destiné à une utilisation personnelle 
 
 > Le développement de cette application s'inscrit dans le projet **Logos**, plateforme en ligne pensée pour le débat.
 
-> Pour plus d'informations, vous trouverez le wiki de Logos [ici](http://wiki-logos.bitnamiapp.com/mediawiki/Main_Page).
+> Pour plus d'informations, consultez le wiki de Logos [ici](http://wiki-logos.bitnamiapp.com/mediawiki/Main_Page).
 
 
 ## Wiki
