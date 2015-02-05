@@ -1,5 +1,5 @@
-* 
-** Choisissez votre problématique
+* Machin
+ * Choisissez votre problématique
 * Cochez les valeurs entrant en compte dans votre décision
 * Sélectionnez les solutions que vous souhaitez comparer
 
