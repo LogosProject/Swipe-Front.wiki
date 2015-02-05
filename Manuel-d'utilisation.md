@@ -3,7 +3,7 @@
  * Cochez les valeurs entrant en compte dans votre décision
  * Sélectionnez les solutions que vous souhaitez comparer
 
-> Lors de ces 3 étapes, il vous est possible de créer une nouvelle problématique/valeur/solution avec le bouton +.
+> Lors de ces 3 étapes, il vous est possible de créer une nouvelle problématique/valeur/solution avec le bouton ⊕.
 
 * Évaluations
  * Fixez l'importance de chaque valeur choisie avec des points.
