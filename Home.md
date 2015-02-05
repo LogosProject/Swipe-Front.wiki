@@ -8,4 +8,5 @@ Logos Swipe est une application Android destiné à une utilisation personnelle 
 
 
 ## Wiki
+* [Instructions d'installation](https://github.com/LogosProject/Swipe-Front/wiki/Instructions-d%27installation) : Tout le nécessaire pour pouvoir commencer à développer
 * [Manuel d'utilisation](https://github.com/LogosProject/Swipe-Front/wiki/Manuel-d%27utilisation) : Comment utiliser l'application
