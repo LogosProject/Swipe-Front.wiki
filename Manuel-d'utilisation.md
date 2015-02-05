@@ -1,7 +1,7 @@
-
-* Choisissez votre problématique
+* 
+** Choisissez votre problématique
 * Cochez les valeurs entrant en compte dans votre décision
-* Choisissez les solutions que vous souhaitez comparer
+* Sélectionnez les solutions que vous souhaitez comparer
 
 > Lors de ces 3 étapes, il vous est possible de créer une nouvelle problématique/valeur/solution avec le bouton +.
 
