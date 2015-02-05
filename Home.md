@@ -1,5 +1,11 @@
+Bienvenue sur le Wiki de Logos Swipe ! Vous y trouverez plus d'informations sur les choix techniques, la conception et les exigences minimales requises pour faire fonctionner l'application sur votre smartphone.
+
+Le wiki général de **Logos** est [ici](http://wiki-logos.bitnamiapp.com/mediawiki/Main_Page).
+
+## Description
+
+Logos Swipe est une application Android destiné à une utilisation personnelle de prise de décision. Définissez votre problématique et les valeurs entrant en compte dans votre décision, confrontez les solutions que vous souhaitez comparer en vous aidant de débats et visualisez le résultat sous forme de graphique !
 
 
-Bienvenue sur le Wiki de Logos Swipe !
-
-Le wiki général de Logos peut être trouvé à cette adresse : http://wiki-logos.bitnamiapp.com/mediawiki/Main_Page
+## Wiki
+* [Manuel d'utilisation](https://github.com/LogosProject/Swipe-Front/wiki/Manuel-d%27utilisation) : Comment utiliser l'application
