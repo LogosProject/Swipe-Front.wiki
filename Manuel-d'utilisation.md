@@ -5,6 +5,8 @@
 
 > Lors de ces 3 étapes, il vous est possible de créer une nouvelle problématique/valeur/solution avec le bouton ⊕.
 
+***
+
 * Évaluations
  * Fixez l'importance de chaque valeur choisie avec des points
  * Confrontez vos solutions 2 par 2 à l'aide du curseur selon la valeur indiquée
