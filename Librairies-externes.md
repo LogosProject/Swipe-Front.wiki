@@ -1,6 +1,6 @@
 ### MaterialTabs
 
-Cette librairie permet de générer des vues tabulaires customisées.
+Cette librairie permet de générer des onglets customisés.
 
 [Repository Github] (https://github.com/neokree/MaterialTabs)
 
