@@ -1,12 +1,20 @@
 ### greenDAO
+
 greenDAO est un ORM exploitant des bases de données SQLite. Il permet de mapper nos objets Java en base de données.
 
 [Site](http://greendao-orm.com/)
 
 ### Volley
+
 Volley permet d'executer des requêtes HTTP. Il permet d’interroger l'API qui centralise les informations sur les arbres.
 
 [Site](http://developer.android.com/training/volley/index.html)
+
+### FloatingActionButton
+
+Cette librairie met à disposition des boutons d'action dont la visibilité dépend de l'état de la barre de défilement.
+
+<img src="https://github.com/makovkastar/FloatingActionButton/raw/master/art/demo.gif" width="200px"/>
 
 
 ### MaterialTabs
