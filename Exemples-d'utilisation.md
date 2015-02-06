@@ -1,3 +1,3 @@
-* Je suis bientôt diplômé et vais postuler pour un '''premier emploi'''. Quelle filiale choisir selon mes ambitions en terme de salaire, de temps libre, de relations sociales ?
-* J'ai un rythme de vie fatiguant, pour autant j'aimerais '''cuisiner plus souvent''' mes repas pour des raisons économiques et diététiques. Quels types de plats seraient accessibles ?
-* Je suis devenu végétarien pour des raisons éthiques, sanitaires et écologiques. Je pense que ma '''consommation d'œufs''' peut avoir des impacts selon certains critères parmi les précédents. Comment dois-je orienter cette consommation pour rester cohérent ?
+* Je suis bientôt diplômé et vais postuler pour un **premier emploi**. Quelle filiale choisir selon mes ambitions en terme de salaire, de temps libre, de relations sociales ?
+* J'ai un rythme de vie fatiguant, pour autant j'aimerais **cuisiner plus souvent** mes repas pour des raisons économiques et diététiques. Quels types de plats seraient accessibles ?
+* Je suis devenu végétarien pour des raisons éthiques, sanitaires et écologiques. Je pense que ma **consommation d'œufs** peut avoir des impacts selon certains critères parmi les précédents. Comment dois-je orienter cette consommation pour rester cohérent ?
