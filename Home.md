@@ -1,4 +1,4 @@
-Bienvenue sur le Wiki de Logos Swipe ! Vous y trouverez plus d'informations sur les choix techniques, la conception et les exigences minimales requises pour faire fonctionner l'application sur votre smartphone.
+Bienvenue sur le Wiki de Logos Swipe ! Vous y trouverez plus d'informations sur l'utilisation de Logos Swipe sur votre smartphone, ainsi que les aspects techniques..
 
 ## Description
 
