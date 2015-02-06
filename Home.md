@@ -2,7 +2,9 @@ Bienvenue sur le Wiki de Logos Swipe ! Vous y trouverez plus d'informations sur 
 
 ## Description
 
-Logos Swipe est une application Android destiné à une utilisation personnelle de **prise de décision**. Définissez votre problématique et les valeurs entrant en compte dans votre décision, confrontez les solutions que vous souhaitez comparer en vous aidant de débats, puis visualisez le résultat sous forme de graphique !
+Logos Swipe est une application destinée à une utilisation personnelle de **prise de décision**.
+
+Définissez votre problématique et les valeurs entrant en compte dans votre décision, confrontez les solutions que vous souhaitez comparer en vous aidant de débats, puis visualisez le résultat sous forme de graphique !
 
 > Le développement de cette application s'inscrit dans le projet **Logos**, plateforme en ligne pensée pour le débat.
 
